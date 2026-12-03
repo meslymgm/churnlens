@@ -1,0 +1,15 @@
+.venv/
+
+data/
+data/raw/
+data/processed/
+
+#jupyter
+.ipynb_checkpoints/
+
+.env
+__pycache__/
+*.pyc
+
+.ruff_cache/
+.pytest_cache/
