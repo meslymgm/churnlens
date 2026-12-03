@@ -15,10 +15,10 @@ descriptions follow the Iranian Churn Dataset documentation.
 | Frequency of SMS | Number of text messages | Integer count | 0–522 | |
 | Distinct Called Numbers | Number of distinct numbers called | Integer count | 0–97 | |
 | Age Group | Ordinal age-group category | Ordinal | 1–5 | 1 represents the younger group and 5 the older group; group cutoffs are not specified here. |
-| Tariff Plan | Customer tariff-plan category | Categorical | 0–1 | The observed 0/1 encoding differs from the 1/2 encoding described in the dataset documentation; confirm the mapping before interpreting category labels. |
-| Status | Customer activity status | Categorical | 0–1 | The observed 0/1 encoding differs from the 1/2 encoding described in the dataset documentation; confirm the mapping before interpreting category labels. |
+| Tariff Plan | Customer tariff-plan category | Categorical | 0–1 | mapped 0:Pay as you go and 1: Contractual |
+| Status | Customer activity status |Binary Categorical | 0–1 | mapped 0: Active and 1: Inactive |
 | Age | Customer age, in years | Integer | 15–55 | |
-| Customer Value | Calculated customer value | Numeric | 0–2,165.28 | Unit and calculation details are not specified here. |
+| Customer Value | Calculated customer value | Continuous Numerical | 0–2,165.28 | Unit and calculation details are not specified here. |
 
 The source dataset describes the customer attributes as aggregated over the
 first nine months, with churn status measured at the end of month 12 and a
